@@ -1,0 +1,11 @@
+# One domain per line
+# Example:
+
+example-phishing-domain.com
+
+
+# Outright fraud / scam sites
+www.electropi.in
+electropi.in
+www.electronicscomp.com
+electronicscomp.com
